@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: invara-website
+    runtime: static
+    buildCommand: mkdir -p dist && cp index.html *.js *.webp *.jpg three-LICENSE.txt dist/
+    staticPublishPath: ./dist
